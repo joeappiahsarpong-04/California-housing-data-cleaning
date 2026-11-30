@@ -1,6 +1,6 @@
-# Housing SQL Data Cleaning and Analysis
+# Housing SQL Data Cleaning 
 
-A data quality audit and analysis of 20,640 California neighborhood records, written in T-SQL for SQL Server.
+A data quality audit of 20,640 California neighborhood records, written in T-SQL for SQL Server.
 
 Each row is a census block group (a neighborhood summary), not an individual home.
 
@@ -8,7 +8,7 @@ Each row is a census block group (a neighborhood summary), not an individual hom
 
 1. Audit the data for missing values, duplicates, impossible values, capped values and outliers.
 2. Clean it without destroying information: problem rows are flagged, not deleted.
-3. Answer practical questions about price, income, affordability and crowding.
+
 
 ## Cleaning summary
 
@@ -30,19 +30,6 @@ The raw data is preserved in `dbo.housing_backup`, so every change is traceable 
 - **Caps are likely, not confirmed.** They are based on the pile-up at the maximum and public descriptions of this dataset, not on confirmation from the data owner.
 - **Outlier cutoffs are judgment calls.** I used more than 20 rooms or more than 10 people per household. These are my choices, not rules from the data.
 
-## Analysis questions
-
-`housing_analysis.sql` answers five questions:
-
-1. How much more do coastal areas cost than inland areas?
-2. How strongly does income track price?
-3. Where is housing least affordable (price-to-income ratio)?
-4. Where is housing most crowded?
-5. Where are the premium (capped) neighborhoods?
-
-## Findings
-
-<!-- Replace this section with your own results from housing_analysis.sql, one or two sentences per question. Delete this comment when done. -->
 
 ## Limitations
 
